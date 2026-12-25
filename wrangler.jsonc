@@ -1,7 +1,8 @@
 {
+  "$schema": "node_modules/wrangler/config-schema.json",
   "name": "sir-english-ai-api",
   "main": "index.js",
-  "compatibility_date": "2026-01-01",
+  "compatibility_date": "2024-03-20",
   "vars": {
     "APP_ENV": "production",
     "FRONTEND_URL": "https://tafikbd.github.io/sir-english-ai/",
@@ -9,9 +10,9 @@
     "CHAT_MODEL": "openai/gpt-oss-120b",
     "STT_MODEL": "whisper-large-v3-turbo",
     "VISION_MODEL": "meta-llama/llama-4-scout-17b-16e-instruct",
-    "SESSION_TTL_DAYS": "30"
-    "BOT_TOKEN ": "youbottoken",
-    "GROQ_API_KEY ": "yourGroqAPItoken",
+    "SESSION_TTL_DAYS": "30",
+    "BOT_TOKEN": "",
+    "GROQ_API_KEY": ""
   },
   "kv_namespaces": [
     {
