@@ -8,9 +8,9 @@
  * No separate D1 database or SQL migrations needed!
  */
 
-import CURRICULUM from "./data/academy_curriculum.json";
-import CAPSTONE_DATA from "./data/capstone_data.json";
-import VOICE_PRO_DATA from "./data/voice_pro_data.json";
+import CURRICULUM from "./academy_curriculum.json";
+import CAPSTONE_DATA from "./capstone_data.json";
+import VOICE_PRO_DATA from "./voice_pro_data.json";
 
 const enc = new TextEncoder();
 const RATE_WINDOW_SEC = 60;
