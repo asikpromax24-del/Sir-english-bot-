@@ -1,0 +1,165 @@
+{
+  "PASS": 70,
+  "STEPS": {
+    "research": {
+      "title": "Industry and company research",
+      "bn": "শিল্প ও কোম্পানি গবেষণা",
+      "task": "Research your company and its industry: market, competitors, trends, and name your sources.",
+      "min_words": 80,
+      "criteria": [
+        [
+          "Industry context",
+          "industry"
+        ],
+        [
+          "Company evidence and sources",
+          "industry"
+        ],
+        [
+          "Clear writing",
+          "communication"
+        ]
+      ]
+    },
+    "business": {
+      "title": "Business model and environment",
+      "bn": "ব্যবসায়িক মডেল",
+      "task": "Explain customers, value offered, revenue, costs, risks and workplace culture.",
+      "min_words": 60,
+      "criteria": [
+        [
+          "Business model",
+          "industry"
+        ],
+        [
+          "Professional environment",
+          "industry"
+        ],
+        [
+          "Logical structure",
+          "communication"
+        ]
+      ]
+    },
+    "profile": {
+      "title": "Introduction and professional profile",
+      "bn": "পেশাগত পরিচিতি",
+      "task": "Write your introduction and profile: background, skills with examples, goal.",
+      "min_words": 50,
+      "criteria": [
+        [
+          "Self-introduction",
+          "communication"
+        ],
+        [
+          "Credible evidence",
+          "communication"
+        ],
+        [
+          "Value to contacts",
+          "networking"
+        ]
+      ]
+    },
+    "networking": {
+      "title": "Networking roleplay",
+      "bn": "নেটওয়ার্কিং রোলপ্লে",
+      "task": "Hold a conversation with a contact at the company (at least 4 replies), then assess it.",
+      "min_words": 30,
+      "criteria": [
+        [
+          "Opening and rapport",
+          "networking"
+        ],
+        [
+          "Questions and listening",
+          "networking"
+        ],
+        [
+          "Professional expression",
+          "communication"
+        ]
+      ]
+    },
+    "outreach": {
+      "title": "Outreach and follow-up",
+      "bn": "যোগাযোগ ও ফলো-আপ",
+      "task": "Write an outreach message AND a follow-up after no reply or after meeting.",
+      "min_words": 60,
+      "criteria": [
+        [
+          "Personalised purpose",
+          "networking"
+        ],
+        [
+          "Follow-up etiquette",
+          "networking"
+        ],
+        [
+          "Tone and accuracy",
+          "communication"
+        ]
+      ]
+    },
+    "scenario": {
+      "title": "Workplace scenario",
+      "bn": "কর্মক্ষেত্রের পরিস্থিতি",
+      "task": "A key client's delivery will be one week late. Write what you say to the client and your manager, and your plan.",
+      "min_words": 60,
+      "criteria": [
+        [
+          "Handling the problem",
+          "communication"
+        ],
+        [
+          "Stakeholder relationship",
+          "networking"
+        ],
+        [
+          "Business judgement",
+          "industry"
+        ]
+      ]
+    },
+    "presentation": {
+      "title": "Research presentation",
+      "bn": "গবেষণা উপস্থাপনা",
+      "task": "Write the script of a 3-minute presentation of your research with a recommendation.",
+      "min_words": 100,
+      "criteria": [
+        [
+          "Presentation structure",
+          "communication"
+        ],
+        [
+          "Persuasive delivery of ideas",
+          "communication"
+        ],
+        [
+          "Insight and recommendation",
+          "industry"
+        ]
+      ]
+    },
+    "final": {
+      "title": "Final integrated assessment",
+      "bn": "চূড়ান্ত মূল্যায়ন",
+      "task": "A contact asks: why this company, what would you contribute, and how will you build the relationship? Answer fully.",
+      "min_words": 120,
+      "criteria": [
+        [
+          "Integrated communication",
+          "communication"
+        ],
+        [
+          "Relationship strategy",
+          "networking"
+        ],
+        [
+          "Industry reasoning",
+          "industry"
+        ]
+      ]
+    }
+  }
+}

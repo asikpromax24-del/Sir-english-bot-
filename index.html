@@ -1,0 +1,184 @@
+<!DOCTYPE html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sir English AI</title><link rel="stylesheet" href="style.css"><script src="https://telegram.org/js/telegram-web-app.js"></script><link rel="stylesheet" href="pro_studio.css">
+</head><body>
+<div id="toast"></div>
+<header class="top"><svg class="lg" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-label="Sir English AI logo"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366F1"/><stop offset=".55" stop-color="#8B5CF6"/><stop offset="1" stop-color="#EC4899"/></linearGradient><linearGradient id="lgB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDE68A"/><stop offset="1" stop-color="#F59E0B"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="18" fill="url(#lgA)"/><path d="M32 13 8 24l24 11 18-8.2V38h4V24L32 13Z" fill="url(#lgB)"/><path d="M17 33v9c0 3.2 6.7 7 15 7s15-3.800 15-7v-9l-15 6.800L17 33Z" fill="#fff" opacity=".95"/><circle cx="50" cy="44" r="3" fill="#FDE68A"/><path d="M50 38v6" stroke="#FDE68A" stroke-width="2" stroke-linecap="round"/></svg><div class="brand"><b>Sir English <em>AI</em></b><small data-i="tag"></small></div><span class="sp"></span>
+<button class="btn ghost sm" id="langBtn">EN/BN</button><button class="btn ghost sm" id="syncBtn">⟳ Sync</button></header>
+
+<section class="scr" id="s-onb">
+ <div class="card" style="text-align:center"><svg style="width:96px;height:96px;filter:drop-shadow(0 8px 24px #8b5cf6aa)" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-label="Sir English AI logo"><defs><linearGradient id="lgA2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366F1"/><stop offset=".55" stop-color="#8B5CF6"/><stop offset="1" stop-color="#EC4899"/></linearGradient><linearGradient id="lgB2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDE68A"/><stop offset="1" stop-color="#F59E0B"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="18" fill="url(#lgA2)"/><path d="M32 13 8 24l24 11 18-8.2V38h4V24L32 13Z" fill="url(#lgB2)"/><path d="M17 33v9c0 3.2 6.7 7 15 7s15-3.800 15-7v-9l-15 6.800L17 33Z" fill="#fff" opacity=".95"/><circle cx="50" cy="44" r="3" fill="#FDE68A"/><path d="M50 38v6" stroke="#FDE68A" stroke-width="2" stroke-linecap="round"/></svg><h1 data-i="learn"></h1><p class="mu" data-i="learnbn"></p></div>
+ <div class="card">🎓 <span data-i="f1"></span></div><div class="card">🎙️ <span data-i="f2"></span></div><div class="card">📊 <span data-i="f3"></span></div>
+ <button class="btn" id="startBtn" data-i="start"></button>
+</section>
+<section class="scr" id="s-pers">
+ <h1 data-i="pers"></h1>
+ <p class="mu" data-i="name"></p><input id="inName" maxlength="30">
+ <h2 data-i="goal"></h2><div id="goals"></div>
+ <h2 data-i="daily"></h2><div id="mins"></div>
+ <h2 data-i="ulang"></h2><div id="langs"></div>
+ <br><button class="btn" id="contBtn" data-i="cont"></button>
+</section>
+<section class="scr" id="s-place">
+ <h1 data-i="place"></h1><p class="mu" data-i="placeNote"></p>
+ <div id="qBox" class="card"></div><div class="bar"><i id="qBar" style="width:0"></i></div>
+ <br><button class="btn ghost" id="skipPlace" data-i="skip"></button>
+</section>
+
+<section class="scr" id="s-home">
+ <div class="card row hero"><div><p class="mu" data-i="cefr"></p><h1 id="hCefr">A1</h1><p class="mu" id="hGoalTx"></p></div><div class="ring" id="hRing"><i id="hPct">0%</i></div></div>
+ <div class="stat"><div>🔥<b id="hStreak">0</b>Streak</div><div>⚡<b id="hXp">0</b>XP</div><div>⏱<b id="hMin">0</b>min</div></div>
+ <div class="card dw" id="dailyWord"></div>
+ <div class="card"><h2>Coach Maya ✔</h2><p id="hHi"></p><br><button class="btn" id="talkMaya" data-i="talk"></button></div>
+ <h2 data-i="plan"></h2><div id="plan"></div>
+ <h2 data-i="quick"></h2><div class="grid" id="quick"></div>
+</section>
+
+<section class="scr" id="s-coach">
+ <div class="card"><b>Coach Maya ✔ — AI Voice Teacher</b><p class="mu" data-i="turnNote"></p><p class="mu" id="status">●</p></div>
+ <div id="chips"></div><div class="card" id="chatbox"></div>
+ <p class="mu" data-i="echo"></p>
+ <div class="wave" id="wave"></div>
+ <button class="mic" id="mic">🎙️</button><p class="mu" style="text-align:center" data-i="hold"></p>
+ <div class="row"><button class="btn ghost sm" id="callBtn" data-i="callOn"></button><button class="btn ghost sm" id="handsBtn" data-i="hands"></button><button class="btn ghost sm" id="muteBtn" data-i="mute"></button><button class="btn ghost sm" id="bargeBtn">🎧</button><button class="btn danger sm" id="stopBtn" data-i="stop"></button></div>
+ <div class="row" style="margin-top:8px"><button class="chip" data-sp="0.75">0.75x</button><button class="chip sel" data-sp="1">1x</button><button class="chip" data-sp="1.25">1.25x</button></div>
+ <div class="row" style="margin-top:8px"><button class="btn ghost sm" id="fileBtn" style="flex:0">📎</button><input type="file" id="fileIn" class="hide" accept="audio/*,image/*,.pdf,.txt,.md,.csv"><input id="msgIn" placeholder="Message Maya..."><button class="btn sm" id="sendBtn" style="flex:0">➤</button></div>
+ <div class="row" style="margin-top:8px"><button class="btn ghost sm" id="hintBtn" data-i="hint"></button><button class="btn ghost sm" id="clearBtn" data-i="clear"></button><button class="btn sm" id="repBtn" data-i="report"></button></div>
+ <div class="card hide" id="repBox"></div>
+</section>
+
+<section class="scr" id="s-grammar">
+ <h1>Grammar Fix ✨</h1><p class="mu">ভুল বাক্য ঠিক করুন</p>
+ <textarea id="gIn" rows="3" placeholder="I did not knew where he live yesterday."></textarea><br><br><button class="btn" id="gBtn" data-i="check"></button>
+ <p class="mu" id="gSt"></p><div id="gOut"></div>
+</section>
+
+<section class="scr" id="s-vocab">
+ <h1>Vocabulary</h1><p class="mu">ফ্ল্যাশকার্ড • মনে রাখুন সহজে</p>
+ <div class="card row"><div><b data-i="mastery"></b> <span id="vMast">0%</span></div><div id="vCount"></div></div>
+ <div class="card flash" id="flash"></div>
+ <div class="row"><button class="btn ghost" id="vListen" data-i="listen"></button><button class="btn ghost" id="vFlip" data-i="flip"></button></div>
+ <div class="row" style="margin-top:8px"><button class="btn danger" data-g="0">Again</button><button class="btn ghost" data-g="1">Hard</button><button class="btn" data-g="2">Good</button><button class="btn ghost" data-g="3">Easy</button></div>
+ <p class="mu" id="vNext"></p>
+ <h2>✨ AI</h2><div class="row"><input id="vTopic" placeholder="Topic: travel, job..."><button class="btn sm" id="vGen" style="flex:0;white-space:nowrap">✨ AI words</button></div><br><button class="btn ghost" id="vQuizBtn">🧠 Quiz</button><div id="vQuiz"></div><h2 data-i="addWord"></h2><div class="row"><input id="wW" placeholder="Word"><input id="wB" placeholder="বাংলা অর্থ"></div><br><button class="btn ghost" id="wAdd" data-i="add"></button>
+</section>
+
+<section class="scr" id="s-role">
+ <h1 id="rHi"></h1><div class="card row"><div>⚡ <b id="rXp">0</b> XP</div><div id="rLv"></div><div>⏱ <b id="rMin">0</b></div></div>
+ <h2 data-i="chooseRole"></h2><div id="roles"></div>
+</section>
+
+<section class="scr" id="s-pitch">
+ <div class="card"><p class="mu">Your Question</p><b id="pQ">Tell me about yourself and why you are a good fit for this role.</b><p class="mu">টিপস: ৩-৪টি বাক্যে নিজের সম্পর্কে বলুন।</p></div>
+ <div class="big" id="pTime">00:00</div><p class="mu" style="text-align:center" id="pSt">/ 01:00</p><div class="wave" id="pWave"></div>
+ <div class="row"><button class="btn ghost" id="pRestart" data-i="restart"></button><button class="btn" id="pMic" data-i="tapStart"></button><button class="btn ghost" id="pPause" data-i="pause"></button></div>
+ <div id="pOut"></div><br><button class="btn" id="pFinish" data-i="finish"></button>
+</section>
+
+<section class="scr" id="s-prog">
+ <div class="card"><b id="pName"></b><p class="mu" id="pLvl"></p></div>
+ <div class="grid" style="grid-template-columns:1fr 1fr"><div class="card">Total XP<h1 id="pXp">0</h1></div><div class="card">Weekly min<h1 id="pMin">0</h1></div><div class="card">CEFR<h1 id="pCefr">A1</h1></div><div class="card">Rank<h1 id="pRank">-</h1></div></div>
+ <h2>Weekly Activity</h2><div class="card"><div class="bars" id="wk"></div></div>
+ <h2>Badges</h2><div id="badges"></div>
+ <h2>Leaderboard <small class="mu">Only Real Users</small></h2><div id="lb"></div>
+</section>
+
+<section class="scr" id="s-listen"><h1>🎧 Listening & Reading</h1><p class="mu">শোনা ও পড়ার অনুশীলন</p><input id="lTopic" placeholder="Topic (airport, doctor, school...)"><br><br><div class="row"><button class="btn" id="lGo">🎧 Listening</button><button class="btn ghost" id="rGo">📖 Reading</button></div><div id="lBox"></div></section>
+<section class="scr" id="s-write"><h1>📝 Writing</h1><p class="mu">লেখার অনুশীলন</p><button class="btn ghost" id="wTask">✨ New task</button><p id="wTaskTx" class="card hide"></p><textarea id="wIn" rows="6" placeholder="Write here..."></textarea><br><br><button class="btn" id="wCheck">Check writing • যাচাই করুন</button><div id="wOut"></div></section>
+<section class="scr" id="s-academy"><h1>🎓 Academy</h1><p class="mu">কোর্স A1–C2 • AI পাঠ • Courses A1–C2</p><div class="card row" id="proEntry" role="button" tabindex="0"><div><b>🎯 Professional Skills Academy</b><br><span class="mu">Communication • Networking • Industry Intelligence • পেশাদার দক্ষতা</span></div><span>▶</span></div><div id="acLevels"></div><div id="acList"></div><div id="acLesson"></div></section>
+<section class="scr" id="s-pro"><div class="row"><button class="btn ghost sm" id="proBack">← Back • ফিরে যান</button></div><h1>🎯 Professional Skills Academy</h1><p class="mu">Learn communication, networking and industry knowledge step by step • ধাপে ধাপে শিখুন</p><div id="proBody"></div></section>
+<section class="scr" id="s-exam"><h1>📋 Exams • পরীক্ষা</h1><p class="mu">Practice estimate only, not an official score • অনুমান মাত্র, অফিসিয়াল স্কোর নয়</p><input id="exTopic" placeholder="Topic (optional) • বিষয়"><br><br>
+<div class="row"><button class="btn" id="exQuiz">🧠 MCQ</button><button class="btn ghost" id="exRead">📖 Reading</button></div>
+<div class="row" style="margin-top:8px"><button class="btn ghost" id="exListen">🎧 Listening</button><button class="btn ghost" id="exWrite">📝 Writing</button><button class="btn ghost" id="exSpeak">🎙 Speaking</button></div>
+<div id="exBox"></div><h2>History • ইতিহাস</h2><div id="exHist"></div></section>
+<section class="scr" id="s-lab"><h1>🧪 Learning Lab</h1><h2>Adaptive mode • মোড</h2><div id="labModes"></div>
+<h2>Daily planner • আজকের পরিকল্পনা</h2><div id="labPlan"></div>
+<h2>8-week roadmap • ৮ সপ্তাহের রোডম্যাপ</h2><button class="btn" id="rmGen">✨ Generate roadmap • তৈরি করুন</button><div id="rmBox"></div>
+<h2>Memory Teacher • স্মৃতি</h2><p class="mu">Maya remembers only what you add here. Turn off or delete anytime. • আপনি যা যোগ করবেন শুধু তাই মায়া মনে রাখবে।</p>
+<div class="row"><button class="btn ghost" id="memToggle"></button><button class="btn ghost" id="memClear">Clear all • সব মুছুন</button></div>
+<div class="row" style="margin-top:8px"><input id="memIn" maxlength="150" placeholder="e.g. I'm preparing for IELTS"><button class="btn sm" id="memAdd" style="flex:0">+</button></div><div id="memList"></div></section>
+<section class="scr" id="s-studio">
+ <h1>🎛️ Studio <span class="tag">NEW</span></h1><p class="mu">ভয়েস • ছবি • PDF বিশ্লেষণ — Voice • Picture • PDF Analysis</p>
+ <div class="tabs" id="stTabs"><button data-t="voice" class="on">🎙 Voice</button><button data-t="pic">🖼 Picture</button><button data-t="pdf">📄 PDF / Text</button></div>
+
+ <div id="st-voice">
+  <div class="card"><b>🎙 Voice Analysis • ভয়েস বিশ্লেষণ</b><p class="mu">রেকর্ড করুন বা অডিও ফাইল দিন। Maya transcript, grammar, fluency ও উচ্চারণ-টিপস দেবে।</p>
+  <div class="wave" id="stWave"></div><button class="btn" id="stRec">🎙 Tap to Record • রেকর্ড শুরু</button>
+  <p class="mu" style="text-align:center;margin:8px 0">অথবা • or</p>
+  <div class="drop" id="stAudioDrop"><big>🎧</big>Audio file (mp3, m4a, wav, ogg)</div><input type="file" id="stAudioIn" class="hide" accept="audio/*"></div>
+  <div id="stVoiceOut"></div>
+ </div>
+
+ <div id="st-pic" class="hide">
+  <div class="card"><b>🖼 Picture Analysis • ছবি বিশ্লেষণ</b><p class="mu">ছবি তুলুন বা গ্যালারি থেকে দিন। লেখা পড়া, বর্ণনা, নতুন শব্দ ও কুইজ।</p>
+  <div class="row"><button class="btn cyan" id="stCam">📷 Camera</button><button class="btn ghost" id="stGal">🖼 Gallery</button></div>
+  <input type="file" id="stCamIn" class="hide" accept="image/*" capture="environment"><input type="file" id="stGalIn" class="hide" accept="image/*">
+  <img id="stPrev" class="prev hide" alt="">
+  <div class="acts hide" id="stPicActs">
+   <button class="btn sm" data-pa="read">📖 Read text • লেখা পড়ো</button><button class="btn sm" data-pa="describe">🗣 Describe in English</button>
+   <button class="btn sm" data-pa="words">📚 Vocabulary from image</button><button class="btn sm" data-pa="translate">🌐 Translate • আমার ভাষায়</button>
+   <button class="btn sm" data-pa="homework">✏️ Homework help</button><button class="btn sm" data-pa="speak">🎤 Speaking task</button></div></div>
+  <div id="stPicOut"></div>
+ </div>
+
+ <div id="st-pdf" class="hide">
+  <div class="card"><b>📄 PDF / Text Analysis • ডকুমেন্ট বিশ্লেষণ</b><p class="mu">PDF, TXT, MD, CSV দিন (selectable-text PDF)। সারাংশ, কঠিন শব্দ, কুইজ, প্রশ্ন-উত্তর।</p>
+  <div class="drop" id="stPdfDrop"><big>📄</big>Tap to choose a file • ফাইল বাছুন</div><input type="file" id="stPdfIn" class="hide" accept=".pdf,.txt,.md,.csv,.json">
+  <p class="mu" id="stPdfName" style="text-align:center"></p>
+  <div class="acts hide" id="stPdfActs">
+   <button class="btn sm" data-fa="summary">📝 Summary • সারাংশ</button><button class="btn sm" data-fa="words">📚 Key words</button>
+   <button class="btn sm" data-fa="quiz">🧠 Quiz me</button><button class="btn sm" data-fa="simplify">🪄 Simplify • সহজ করো</button>
+   <button class="btn sm" data-fa="bn">🌐 Translate • আমার ভাষায়</button><button class="btn sm" data-fa="grammar">✍️ Grammar notes</button></div>
+  <div class="row hide" id="stAsk"><input id="stQ" placeholder="Ask about this file... • প্রশ্ন করুন"><button class="btn sm" id="stQBtn" style="flex:0">➤</button></div></div>
+  <div id="stPdfOut"></div>
+ </div>
+</section>
+<section class="scr" id="s-tools">
+ <h1>🧰 Tools <span class="tag">PRO</span></h1><p class="mu">উচ্চারণ • অনুবাদ • ডিকশনারি • নোটবুক • ব্যাকআপ</p>
+ <div class="tabs" id="tlTabs"><button data-t="shadow" class="on">🗣</button><button data-t="trans">🌐</button><button data-t="dict">📖</button><button data-t="book">📒</button><button data-t="backup">💾</button></div>
+ <div id="tl-shadow"><div class="card"><b>🗣 Pronunciation Shadowing • উচ্চারণ অনুশীলন</b><p class="mu">শুনুন → নিজে বলুন → শব্দ-ধরে মিল দেখুন।</p>
+  <div class="row"><input id="shTopic" placeholder="Topic (optional)"><button class="btn sm" id="shNew" style="flex:0;white-space:nowrap">✨ New</button></div>
+  <div class="card" id="shSent" style="font-size:20px;text-align:center">—</div>
+  <div class="wave" id="shWave"></div>
+  <div class="row"><button class="btn ghost" id="shListen">🔊 Listen</button><button class="btn ghost" id="shSlow">🐢 Slow</button><button class="btn" id="shRec">🎙 Speak</button></div><div id="shOut"></div></div></div>
+ <div id="tl-trans" class="hide"><div class="card"><b>🌐 Translator • অনুবাদক</b>
+  <div class="row" style="margin:8px 0"><button class="chip sel" id="trDir">EN → বাংলা</button></div>
+  <textarea id="trIn" rows="3" placeholder="Type here... • এখানে লিখুন"></textarea><br><br><button class="btn" id="trGo">Translate • অনুবাদ করুন</button><div id="trOut"></div></div></div>
+ <div id="tl-dict" class="hide"><div class="card"><b>📖 Dictionary • ডিকশনারি</b>
+  <div class="row" style="margin-top:8px"><input id="dcIn" placeholder="word or phrase..."><button class="btn sm" id="dcGo" style="flex:0">🔍</button></div><div id="dcOut"></div></div></div>
+ <div id="tl-book" class="hide"><div class="card"><b>📒 Mistake Notebook • ভুলের খাতা</b><div id="bkMist"></div></div>
+  <div class="card"><b>🗂 Saved Notes • সংরক্ষিত নোট</b><div id="bkNotes"></div></div></div>
+ <div id="tl-backup" class="hide"><div class="card"><b>💾 Backup & Restore • ব্যাকআপ</b><p class="mu">আপনার ভোকাব, ভুল, নোট, রোডম্যাপ সব এক জায়গায়। সার্ভার রিসেট হলেও হারাবে না।</p>
+  <button class="btn" id="bkCopy">⧉ Copy backup • ব্যাকআপ কপি</button><br><br><textarea id="bkText" rows="5" placeholder="Paste backup here to restore • রিস্টোরের জন্য পেস্ট করুন"></textarea><br><br><button class="btn ghost" id="bkRestore">♻️ Restore • ফিরিয়ে আনুন</button></div></div>
+</section>
+<div id="langModal" class="modal hide"><div class="sheet"><div class="row" style="margin-bottom:8px"><b>🌍 Language • ভাষা</b><button class="btn ghost sm" id="langX" style="flex:0">✕</button></div><div id="langList"></div></div></div>
+
+<div id="callUI" class="callui hide">
+ <div class="cu-top"><span id="cuTime">00:00</span><span id="cuState" class="pill">●</span><button class="btn ghost sm" id="cuCap" style="flex:0">CC</button></div>
+ <div class="cu-mid"><div class="orb" id="orb"><i></i><i></i><i></i></div><h2 id="cuName">Maya</h2><p class="mu" id="cuHint">…</p>
+  <div class="cu-cap" id="cuAI"></div><div class="cu-cap me" id="cuMe"></div></div>
+ <div class="cu-bar"><button class="cu-b" id="cuMute">🎙<small>Mute</small></button><button class="cu-b" id="cuHelp">💡<small>Help</small></button><button class="cu-b" id="cuRepeat">🔁<small>Repeat</small></button><button class="cu-b" id="cuSlow">🐢<small>Slow</small></button><button class="cu-b end" id="cuEnd">📞<small>End</small></button></div>
+</div>
+<div id="callRep" class="modal hide"><div class="sheet" id="callRepBox"></div></div>
+
+<section class="scr" id="s-path">
+ <h1>🗺 Learning Path <span class="tag">NEW</span></h1><p class="mu" id="pthSub">ধাপে ধাপে A1 থেকে C2 • Step by step A1 → C2</p>
+ <div class="card"><div class="row"><b id="pthPct">0%</b><span class="mu" id="pthCnt"></span></div><div class="bar"><i id="pthBar" style="width:0"></i></div></div>
+ <div id="pthLv"></div><div id="pthList"></div><div id="pthBox"></div>
+</section>
+
+<section class="scr" id="s-skills">
+ <h1>🧩 Skills <span class="tag">NEW</span></h1><p class="mu">Idioms • Phrasebook • Writer • Spelling • Tongue twisters</p>
+ <div class="tabs" id="skTabs"><button data-t="idiom" class="on">🔤</button><button data-t="phrase">🏪</button><button data-t="writer">✉️</button><button data-t="spell">🔠</button><button data-t="twist">🌀</button><button data-t="err">⚠️</button></div>
+ <div id="sk-idiom"><div class="card"><b>🔤 Idioms • Phrasal Verbs • Collocations</b>
+  <div id="idCat" style="margin:8px 0"></div><div class="row"><input id="idTopic" placeholder="Topic (work, travel...)"><button class="btn sm" id="idGo" style="flex:0;white-space:nowrap">✨ Go</button></div><div id="idOut"></div></div></div>
+ <div id="sk-phrase" class="hide"><div class="card"><b>🏪 Situation Phrasebook</b><div id="phChips" style="margin:8px 0"></div><div id="phOut"></div></div></div>
+ <div id="sk-writer" class="hide"><div class="card"><b>✉️ Smart Writer</b><div id="wrType" style="margin:8px 0"></div>
+  <textarea id="wrIn" rows="4" placeholder="Write your points in any language • আপনার পয়েন্ট লিখুন"></textarea><br><br><button class="btn" id="wrGo">✨ Write it in English</button><div id="wrOut"></div></div></div>
+ <div id="sk-spell" class="hide"><div class="card"><b>🔠 Spelling Practice</b><p class="mu">শুনুন, তারপর বানান লিখুন • Listen, then type the spelling.</p>
+  <div class="row"><button class="btn ghost" id="spPlay">🔊 Play</button><button class="btn ghost" id="spNext">↻ New word</button></div><br><input id="spIn" placeholder="Type the word..." autocomplete="off" autocapitalize="off" spellcheck="false"><br><br><button class="btn" id="spCheck">Check</button><div id="spOut"></div></div></div>
+ <div id="sk-twist" class="hide"><div class="card"><b>🌀 Tongue Twisters</b><p class="mu">Tap one → practice in Shadowing.</p><div id="twList"></div></div></div>
+ <div id="sk-err" class="hide"><div class="card"><b>⚠️ Common Mistakes</b><div id="erList"></div></div></div>
+</section>
+<nav id="nav"></nav>
+<script src="app.js"></script><script src="voice_pro.js"></script><script src="capstone.js"></script><script src="pro_studio.js"></script>
+</body></html>

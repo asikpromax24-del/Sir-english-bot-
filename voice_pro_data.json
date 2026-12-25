@@ -1,0 +1,17 @@
+{
+  "CATS": [
+    "grammar",
+    "vocabulary",
+    "structure",
+    "clarity",
+    "relevance",
+    "effectiveness",
+    "professional"
+  ],
+  "LEVELS": [
+    "Beginner",
+    "Intermediate",
+    "Advanced",
+    "Expert Development"
+  ]
+}

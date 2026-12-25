@@ -1,0 +1,20 @@
+{
+  "name": "sir-english-ai-api",
+  "main": "src/index.js",
+  "compatibility_date": "2026-01-01",
+  "vars": {
+    "APP_ENV": "production",
+    "FRONTEND_URL": "https://tafikbd.github.io/sir-english-ai/",
+    "CORS_ORIGINS": "https://tafikbd.github.io",
+    "CHAT_MODEL": "openai/gpt-oss-120b",
+    "STT_MODEL": "whisper-large-v3-turbo",
+    "VISION_MODEL": "meta-llama/llama-4-scout-17b-16e-instruct",
+    "SESSION_TTL_DAYS": "30"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "BOT_KV",
+      "id": "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+    }
+  ]
+}
