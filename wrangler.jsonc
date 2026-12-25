@@ -10,8 +10,8 @@
     "STT_MODEL": "whisper-large-v3-turbo",
     "VISION_MODEL": "meta-llama/llama-4-scout-17b-16e-instruct",
     "SESSION_TTL_DAYS": "30"
-    "BOT_TOKEN": "8842788795:AAHhDdA29TrYDke9NtAX63BmClmxjt1G7MA"
-    "GROQ_API_KEY": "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"
+    "BOT_TOKEN": "your bot token",
+    "GROQ_API_KEY": "your Groq API token",
   },
   "kv_namespaces": [
     {
